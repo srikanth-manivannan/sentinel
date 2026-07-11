@@ -1,0 +1,109 @@
+{
+  "name": "Sentinel",
+  "displayName": "🔐 Sentinel - Security Vulnerability Prevention",
+  "description": "Detects and blocks secrets, API keys, and sensitive data before they leak into your codebase",
+  "longDescription": "Sentinel is a comprehensive security vulnerability prevention system that detects and blocks secrets, API keys, credentials, and sensitive data before they leak into your codebase. Features real-time VS Code integration, git pre-commit hooks, audit logging, and 70+ detection patterns.",
+  "owner": {
+    "name": "Sri Manivannan",
+    "email": "srikanth.gmb@gmail.com",
+    "github": "srikanth-manivannan"
+  },
+  "repository": {
+    "url": "https://github.com/srikanth-manivannan/sentinel",
+    "type": "public",
+    "license": "MIT"
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "api-keys",
+    "vulnerability",
+    "detection",
+    "prevention",
+    "leak-prevention",
+    "credentials",
+    "compliance",
+    "audit",
+    "vs-code",
+    "cli",
+    "git-hooks",
+    "typescript"
+  ],
+  "categories": [
+    "Security",
+    "Developer Tools",
+    "DevSecOps"
+  ],
+  "social": {
+    "title": "🔐 Sentinel - Security Vulnerability Prevention",
+    "description": "Detects and blocks secrets, API keys, and sensitive data before they leak",
+    "image": {
+      "url": "https://raw.githubusercontent.com/srikanth-manivannan/sentinel/main/.github/social-image.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/svg+xml"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "creator": "@srikanth_mb"
+    },
+    "og": {
+      "type": "website",
+      "site_name": "Sentinel"
+    }
+  },
+  "features": [
+    "70+ Detection Patterns",
+    "Real-time VS Code Scanning",
+    "Git Pre-commit Hook Integration",
+    "Audit Logging & Compliance",
+    "Custom Pattern Configuration",
+    "100% Local Processing",
+    "Zero Telemetry",
+    "Team Policy Management"
+  ],
+  "detectionCategories": {
+    "AWS": 3,
+    "Stripe": 4,
+    "GitHub": 4,
+    "JWT & Bearer": 2,
+    "Database": 4,
+    "Private Keys": 5,
+    "Slack": 3,
+    "Google Cloud": 2,
+    "Azure": 2,
+    "Twilio": 2,
+    "SendGrid": 1,
+    "NPM": 1,
+    "Docker": 1,
+    "PII": 4,
+    "Generic APIs": 3,
+    "Environment Variables": 1,
+    "Services": 3,
+    "Others": 5
+  },
+  "stats": {
+    "totalPatterns": 70,
+    "totalCategories": 20,
+    "linesOfCode": 2500,
+    "testCases": 50,
+    "testCoverage": 95,
+    "TypeScriptFiles": 7,
+    "documentationLines": 1400
+  },
+  "links": {
+    "docs": "https://github.com/srikanth-manivannan/sentinel/blob/main/README.md",
+    "contributing": "https://github.com/srikanth-manivannan/sentinel/blob/main/CONTRIBUTING.md",
+    "security": "https://github.com/srikanth-manivannan/sentinel/blob/main/SECURITY.md",
+    "issues": "https://github.com/srikanth-manivannan/sentinel/issues",
+    "discussions": "https://github.com/srikanth-manivannan/sentinel/discussions",
+    "codeOfConduct": "https://github.com/srikanth-manivannan/sentinel/blob/main/CODE_OF_CONDUCT.md"
+  },
+  "platforms": {
+    "vscodeMarketplace": "https://marketplace.visualstudio.com/items?itemName=sentinel.sentinel",
+    "npm": "https://www.npmjs.com/package/@sentinel/cli"
+  },
+  "version": "0.1.0",
+  "releaseDate": "2026-07-11",
+  "status": "active"
+}

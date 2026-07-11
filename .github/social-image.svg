@@ -1,0 +1,102 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e27;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a4d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0099ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <!-- Top accent bar -->
+  <rect width="1200" height="4" fill="url(#accentGradient)"/>
+
+  <!-- Left accent -->
+  <rect width="8" height="630" fill="url(#accentGradient)"/>
+
+  <!-- Lock icon (larger) -->
+  <g transform="translate(100, 120)">
+    <!-- Lock body -->
+    <rect x="20" y="40" width="60" height="80" fill="none" stroke="#00d4ff" stroke-width="3" rx="4"/>
+    <!-- Lock shackle -->
+    <path d="M 35 40 Q 35 10 50 10 Q 65 10 65 40" fill="none" stroke="#00d4ff" stroke-width="3" stroke-linecap="round"/>
+    <!-- Lock dot -->
+    <circle cx="50" cy="65" r="4" fill="#00d4ff"/>
+  </g>
+
+  <!-- Main content area -->
+  <g transform="translate(250, 100)">
+    <!-- Main title -->
+    <text x="0" y="0" font-size="64" font-weight="900" fill="#ffffff">
+      Sentinel
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="70" font-size="32" font-weight="300" fill="#00d4ff">
+      Security Vulnerability Prevention
+    </text>
+
+    <!-- Description -->
+    <text x="0" y="120" font-size="20" fill="#b0b0ff" font-weight="300">
+      Detects and blocks secrets before they leak
+    </text>
+
+    <!-- Features row 1 -->
+    <g transform="translate(0, 170)">
+      <circle cx="0" cy="0" r="4" fill="#00d4ff"/>
+      <text x="15" y="6" font-size="16" fill="#e0e0ff">70+ Detection Patterns</text>
+
+      <circle cx="350" cy="0" r="4" fill="#00d4ff"/>
+      <text x="365" y="6" font-size="16" fill="#e0e0ff">Real-time Scanning</text>
+    </g>
+
+    <!-- Features row 2 -->
+    <g transform="translate(0, 215)">
+      <circle cx="0" cy="0" r="4" fill="#00d4ff"/>
+      <text x="15" y="6" font-size="16" fill="#e0e0ff">Git Hook Protection</text>
+
+      <circle cx="350" cy="0" r="4" fill="#00d4ff"/>
+      <text x="365" y="6" font-size="16" fill="#e0e0ff">100% Local</text>
+    </g>
+
+    <!-- CTA -->
+    <g transform="translate(0, 280)">
+      <rect x="0" y="0" width="220" height="50" fill="#00d4ff" rx="6"/>
+      <text x="110" y="35" font-size="18" font-weight="bold" text-anchor="middle" fill="#0a0e27">
+        github.com/sentinel
+      </text>
+    </g>
+  </g>
+
+  <!-- Right side stats -->
+  <g transform="translate(900, 150)">
+    <!-- Stat 1 -->
+    <text x="0" y="0" font-size="48" font-weight="900" fill="#00d4ff">70+</text>
+    <text x="0" y="30" font-size="14" fill="#b0b0ff">Patterns</text>
+
+    <!-- Stat 2 -->
+    <text x="0" y="100" font-size="48" font-weight="900" fill="#00d4ff">95%</text>
+    <text x="0" y="130" font-size="14" fill="#b0b0ff">Coverage</text>
+
+    <!-- Stat 3 -->
+    <text x="0" y="200" font-size="48" font-weight="900" fill="#00d4ff">MIT</text>
+    <text x="0" y="230" font-size="14" fill="#b0b0ff">License</text>
+  </g>
+
+  <!-- Bottom branding -->
+  <g transform="translate(0, 580)">
+    <rect width="1200" height="50" fill="rgba(0, 212, 255, 0.05)"/>
+    <text x="50" y="35" font-size="14" fill="#b0b0ff">
+      🔐 Open Source Security Tool • TypeScript • Node.js • VS Code Extension
+    </text>
+    <text x="1100" y="35" font-size="14" fill="#b0b0ff" text-anchor="end">
+      sentinel.dev
+    </text>
+  </g>
+</svg>
