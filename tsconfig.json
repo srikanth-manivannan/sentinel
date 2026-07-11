@@ -5,5 +5,7 @@
     "outDir": "./out",
     "rootDir": "./src",
     "strict": true
-  }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "cli", "**/*.test.ts"]
 }
