@@ -26,7 +26,7 @@ describe("SecretDetector", () => {
 
   describe("Stripe Detection", () => {
     test("detects Stripe Live API Key", () => {
-      const text = "sk_live_4eC39HqLyjWDarhtT657tB4s";
+      const text = "sk_live_XXXXXXXXXXXXXXXXXXXXXXXX";
       const findings = detector.scan(text);
       expect(findings).toHaveLength(1);
       expect(findings[0].type).toBe("Stripe Live API Key");
@@ -34,7 +34,7 @@ describe("SecretDetector", () => {
     });
 
     test("detects Stripe Publishable Key", () => {
-      const text = "pk_live_51Hy5ZjBGF2WEYt9h4O5K0wB6";
+      const text = "pk_live_XXXXXXXXXXXXXXXXXXXXXXXX";
       const findings = detector.scan(text);
       expect(findings.length).toBeGreaterThan(0);
     });
@@ -96,13 +96,13 @@ describe("SecretDetector", () => {
 
   describe("Slack Token Detection", () => {
     test("detects Slack Bot Token", () => {
-      const text = "xoxb-1234567890-1234567890-abcdefghijklmnop";
+      const text = "xoxb-1234567890-1234567890-XXXXXXXXXXXX";
       const findings = detector.scan(text);
       expect(findings.length).toBeGreaterThan(0);
     });
 
     test("detects Slack Webhook", () => {
-      const text = "https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXX";
+      const text = "https://hooks.slack.com/services/TXXXXXXXXX/BXXXXXXXXX/XXXXXXXXXXXXXXXXXXXX";
       const findings = detector.scan(text);
       expect(findings.length).toBeGreaterThan(0);
     });
