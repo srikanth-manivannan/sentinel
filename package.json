@@ -1,0 +1,7 @@
+{
+  "name": "sentinel",
+  "version": "0.1.0",
+  "license": "MIT",
+  "engines": {"vscode": "^1.70.0"},
+  "scripts": {"compile": "tsc -p ./"}
+}
