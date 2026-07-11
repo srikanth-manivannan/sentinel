@@ -80,7 +80,7 @@ async function scanDocument(document: vscode.TextDocument) {
 
   const config = vscode.workspace.getConfiguration("sentinel");
   const enableAudit = config.get<boolean>("enableAuditLog", true);
-  const mode = config.get<string>("mode", "warn");
+  // const mode = config.get<string>("mode", "warn");
 
   const text = document.getText();
   const findings = detector.scan(text);
