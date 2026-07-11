@@ -1,0 +1,43 @@
+{
+  "patterns": {
+    "custom": [
+      {
+        "name": "Internal API Key",
+        "regex": "internal_api_key\\s*=\\s*['\\\"]([^'\\\"]+)['\\\"]",
+        "severity": "high",
+        "category": "Internal API"
+      },
+      {
+        "name": "Private IP Range",
+        "regex": "192\\.168\\.[0-9]{1,3}\\.[0-9]{1,3}",
+        "severity": "medium",
+        "category": "Network"
+      },
+      {
+        "name": "Company Domain Secret",
+        "regex": "[a-z0-9]{32}@yourcompany\\.com",
+        "severity": "high",
+        "category": "Company"
+      }
+    ],
+    "disabled": []
+  },
+  "whitelist": [
+    "example.com",
+    "test.com",
+    "demo@example.com"
+  ],
+  "excludePatterns": [
+    "node_modules",
+    ".git",
+    "dist",
+    "build",
+    "coverage",
+    "*.log",
+    "*.tmp"
+  ],
+  "severity": {
+    "minLevel": "medium",
+    "treatHighAsError": true
+  }
+}

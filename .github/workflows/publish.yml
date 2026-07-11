@@ -1,0 +1,99 @@
+name: Publish Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Run tests
+        run: npm test
+
+      - name: Compile extension
+        run: npm run compile
+
+      - name: Get version from tag
+        id: tag_version
+        run: |
+          TAG=${{ github.ref }}
+          echo "VERSION=${TAG#refs/tags/v}" >> $GITHUB_OUTPUT
+
+      - name: Update version in package.json
+        run: |
+          npm version ${{ steps.tag_version.outputs.VERSION }} --no-git-tag-version
+
+      - name: Package extension
+        run: npx vsce package
+
+      - name: Build CLI
+        run: |
+          cd cli
+          npm install
+          npm run build
+
+      - name: Publish to VS Code Marketplace
+        run: |
+          npx vsce publish --pat ${{ secrets.VS_CODE_MARKETPLACE_PAT }}
+
+      - name: Publish CLI to npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          cd cli
+          npm publish
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v1
+        with:
+          body: |
+            ## Sentinel v${{ steps.tag_version.outputs.VERSION }}
+
+            See [CHANGELOG.md](./CHANGELOG.md) for detailed changes.
+
+            ### Installation
+
+            **VS Code Extension:**
+            Search for "Sentinel" in VS Code Extensions marketplace.
+
+            **CLI Tool:**
+            ```bash
+            npm install -g @sentinel/cli
+            sentinel init
+            ```
+
+            ### Breaking Changes
+            None in this release.
+
+            ### New Features
+            - See CHANGELOG.md for full list
+
+            ### Bug Fixes
+            - See CHANGELOG.md for full list
+
+            ---
+            _Sentinel: Security vulnerability prevention for developers_ 🔐
+
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

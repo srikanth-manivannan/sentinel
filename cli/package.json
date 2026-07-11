@@ -1,0 +1,35 @@
+{
+  "name": "@sentinel/cli",
+  "version": "0.1.0",
+  "description": "CLI tool for Sentinel security scanning with git hook integration",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "sentinel": "./dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/sentinel"
+  },
+  "keywords": [
+    "security",
+    "secrets",
+    "cli",
+    "git-hooks",
+    "leak-prevention"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/cli.js",
+    "prepublish": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {}
+}

@@ -1,7 +1,128 @@
 {
   "name": "sentinel",
+  "displayName": "Sentinel",
+  "description": "🔐 Security vulnerability prevention: Detects and blocks secrets, API keys, and sensitive data before they leak into your codebase",
   "version": "0.1.0",
+  "publisher": "sentinel",
   "license": "MIT",
-  "engines": {"vscode": "^1.70.0"},
-  "scripts": {"compile": "tsc -p ./"}
+  "icon": "resources/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/sentinel"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/sentinel/issues"
+  },
+  "homepage": "https://github.com/yourusername/sentinel",
+  "engines": {
+    "vscode": "^1.70.0",
+    "node": ">=18.0.0"
+  },
+  "categories": [
+    "Security",
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "security",
+    "secrets",
+    "api-keys",
+    "leak-prevention",
+    "vulnerability",
+    "compliance",
+    "secrets-detection",
+    "credential-detection"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "sentinel.scanWorkspace",
+        "title": "Sentinel: Scan Entire Workspace",
+        "category": "Sentinel"
+      },
+      {
+        "command": "sentinel.scanCurrentFile",
+        "title": "Sentinel: Scan Current File",
+        "category": "Sentinel"
+      },
+      {
+        "command": "sentinel.showSettings",
+        "title": "Sentinel: Open Settings",
+        "category": "Sentinel"
+      },
+      {
+        "command": "sentinel.viewAuditLog",
+        "title": "Sentinel: View Audit Log",
+        "category": "Sentinel"
+      },
+      {
+        "command": "sentinel.clearAuditLog",
+        "title": "Sentinel: Clear Audit Log",
+        "category": "Sentinel"
+      }
+    ],
+    "configuration": {
+      "title": "Sentinel",
+      "properties": {
+        "sentinel.mode": {
+          "type": "string",
+          "enum": [
+            "warn",
+            "block"
+          ],
+          "default": "warn",
+          "markdownDescription": "Detection mode: `warn` shows warnings, `block` prevents typing secrets"
+        },
+        "sentinel.enableAuditLog": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable audit logging of detected secrets for compliance"
+        },
+        "sentinel.customPatternsFile": {
+          "type": "string",
+          "default": ".sentinelrc.json",
+          "description": "Path to custom detection patterns file"
+        },
+        "sentinel.excludePatterns": {
+          "type": "array",
+          "default": [
+            "node_modules",
+            ".git",
+            "dist",
+            "build"
+          ],
+          "description": "File patterns to exclude from scanning"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "lint:fix": "eslint src --ext ts --fix",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.70.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0",
+    "vsce": "^2.15.0"
+  },
+  "dependencies": {}
 }
