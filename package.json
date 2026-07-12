@@ -3,17 +3,16 @@
   "displayName": "Sentinel",
   "description": "🔐 Security vulnerability prevention: Detects and blocks secrets, API keys, and sensitive data before they leak into your codebase",
   "version": "0.1.0",
-  "publisher": "sentinel",
+  "publisher": "srikanth-sentinel",
   "license": "MIT",
-  "icon": "resources/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/sentinel"
+    "url": "https://github.com/srikanth-manivannan/sentinel"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/sentinel/issues"
+    "url": "https://github.com/srikanth-manivannan/sentinel/issues"
   },
-  "homepage": "https://github.com/yourusername/sentinel",
+  "homepage": "https://github.com/srikanth-manivannan/sentinel",
   "engines": {
     "vscode": "^1.70.0",
     "node": ">=18.0.0"
