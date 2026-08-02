@@ -92,20 +92,34 @@ sentinel init
 
 `git diff --cached` is scanned as one block of text (the full staged diff, not file-by-file). Only a **high-severity** finding blocks the commit; other severities are printed as warnings but don't block. A `--force` flag on `commit-hook` itself would downgrade a block to a warning, but the hook script `init` installs doesn't pass it — so in practice, the installed hook always blocks on a high-severity finding.
 
-```mermaid
-flowchart TD
-    A[git commit] --> B["pre-commit hook runs: sentinel commit-hook"]
-    B --> C[List staged files]
-    C --> D{Any files staged?}
-    D -->|No| E["Exit 0 — commit proceeds"]
-    D -->|Yes| F[Get full staged diff]
-    F --> G[Run detection engine on diff]
-    G --> H{Any findings?}
-    H -->|No| I["Exit 0 — commit proceeds"]
-    H -->|Yes| J{Any HIGH severity finding?}
-    J -->|No| K["Print warnings, exit 0 — commit proceeds"]
-    J -->|Yes| L["Exit 1 — commit blocked"]
 ```
+git commit
+    │
+    ▼
+pre-commit hook runs: sentinel commit-hook
+    │
+    ▼
+Any files staged? ──No──▶ exit 0, commit proceeds
+    │ Yes
+    ▼
+Get full staged diff, run detection engine
+    │
+    ▼
+Any findings? ──No──▶ exit 0, commit proceeds
+    │ Yes
+    ▼
+Any HIGH severity finding?
+    │
+  ┌─┴─────────────┐
+  No               Yes
+  │                │
+  ▼                ▼
+print warnings   exit 1
+exit 0, commit   commit blocked
+proceeds
+```
+
+(Full Mermaid version: [ARCHITECTURE.md](./ARCHITECTURE.md))
 
 To skip the check for a specific commit:
 
@@ -181,12 +195,17 @@ jobs:
 
 The `scan` command exits non-zero when secrets are found, causing the workflow step to fail — nothing CI-specific happens beyond running the command.
 
-```mermaid
-flowchart LR
-    A[CI job starts] --> B["npx sentinel-cli scan ."]
-    B --> C{Any secrets found?}
-    C -->|No| D["Exit 0 — step succeeds"]
-    C -->|Yes| E["Exit 1 — step fails, workflow marked failed"]
+```
+CI job starts
+    │
+    ▼
+npx sentinel-cli scan .
+    │
+    ▼
+Any secrets found? ──No──▶ exit 0, step succeeds
+    │ Yes
+    ▼
+exit 1, step fails, workflow marked failed
 ```
 
 ## Links
@@ -194,7 +213,7 @@ flowchart LR
 - [Main repo & VS Code extension](https://github.com/srikanth-manivannan/sentinel)
 - [Issues](https://github.com/srikanth-manivannan/sentinel/issues)
 - [Security policy](https://github.com/srikanth-manivannan/sentinel/blob/main/SECURITY.md)
-- [Architecture notes](./ARCHITECTURE.md) — internals of `scan`, the detection engine, and `init`, for contributors
+- [Architecture notes](./ARCHITECTURE.md) — internals of `scan`, the detection engine, `commit-hook`, and `init`, with Mermaid diagrams, for contributors
 
 ## License
 

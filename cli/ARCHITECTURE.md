@@ -40,6 +40,25 @@ flowchart TD
     F --> G[Return findings]
 ```
 
+## `git commit` with the hook installed
+
+`git diff --cached` is scanned as one block of text (the full staged diff, not file-by-file). Only a HIGH-severity finding blocks the commit; other severities are printed as warnings but don't block.
+
+```mermaid
+flowchart TD
+    A[git commit] --> B["pre-commit hook runs: sentinel commit-hook"]
+    B --> C[List staged files]
+    C --> D{Any files staged?}
+    D -->|No| E["Exit 0 — commit proceeds"]
+    D -->|Yes| F[Get full staged diff]
+    F --> G[Run detection engine on diff]
+    G --> H{Any findings?}
+    H -->|No| I["Exit 0 — commit proceeds"]
+    H -->|Yes| J{Any HIGH severity finding?}
+    J -->|No| K["Print warnings, exit 0 — commit proceeds"]
+    J -->|Yes| L["Exit 1 — commit blocked"]
+```
+
 ## `sentinel init` — hook installation
 
 ```mermaid
