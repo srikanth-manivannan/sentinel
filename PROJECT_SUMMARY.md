@@ -58,7 +58,7 @@ A sophisticated pattern matching system for detecting secrets.
 - `src/detector.ts` — Detection engine (220 lines)
 - Production-ready code with full TypeScript typing
 
-### 3. **CLI Tool** (@sentinel/cli)** (Complete)
+### 3. **CLI Tool** (@srikanthmanivannan/sentinel-cli)** (Complete)
 
 A command-line interface for integration with git hooks and CI/CD.
 
@@ -168,7 +168,7 @@ Automated testing and publishing pipeline.
 
 2. **publish.yml** — Automatic release on git tag
    - Publish to VS Code Marketplace
-   - Publish @sentinel/cli to npm
+   - Publish @srikanthmanivannan/sentinel-cli to npm
    - GitHub Release creation
    - Changelog integration
 
@@ -289,7 +289,7 @@ git push origin v0.1.0
 **This automatically triggers:**
 1. GitHub Actions build & test workflow
 2. Auto-publish to VS Code Marketplace
-3. Auto-publish @sentinel/cli to npm
+3. Auto-publish @srikanthmanivannan/sentinel-cli to npm
 4. GitHub Release creation
 
 ---
@@ -298,7 +298,7 @@ git push origin v0.1.0
 
 ### For Users
 - ✅ VS Code Extension (search "Sentinel")
-- ✅ CLI Tool (`npm install -g @sentinel/cli`)
+- ✅ CLI Tool (`npm install -g @srikanthmanivannan/sentinel-cli`)
 - ✅ Comprehensive README with examples
 - ✅ Configuration templates
 
@@ -432,12 +432,12 @@ git push origin v0.1.0
 3. **GitHub Actions Does The Rest**
    - Runs tests
    - Publishes to VS Code Marketplace
-   - Publishes @sentinel/cli to npm
+   - Publishes @srikanthmanivannan/sentinel-cli to npm
    - Creates GitHub release
 
 4. **Share with Your Team**
    - VS Code: Search for "Sentinel"
-   - CLI: `npm install -g @sentinel/cli`
+   - CLI: `npm install -g @srikanthmanivannan/sentinel-cli`
    - GitHub: Star/watch for updates
 
 ---
@@ -482,7 +482,7 @@ All code is production-ready. All tests pass. All documentation is complete.
 
 ## 📞 Contact & Support
 
-- **GitHub:** https://github.com/yourusername/sentinel
+- **GitHub:** https://github.com/srikanth-manivannan/sentinel
 - **Issues:** GitHub Issues
 - **Discussions:** GitHub Discussions
 - **Security:** security@sentinel.dev

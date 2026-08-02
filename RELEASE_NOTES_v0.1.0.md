@@ -216,7 +216,7 @@ Sentinel v0.1.0 is a **functional beta release** with core detection capabilitie
 #### Mitigation for v0.1.0:
 - Used "srikanth-sentinel" as unique identifier
 - Still can use "Sentinel" as display name in VS Code
-- npm package as `@sentinel/cli` (different namespace)
+- npm package as `@srikanthmanivannan/sentinel-cli` (different namespace)
 - Will rebrand once user base established
 
 ---

@@ -10,7 +10,7 @@ Be respectful, inclusive, and focus on the code, not the person. We're all here 
 
 ### Reporting Bugs
 
-If you find a bug, please [open an issue](https://github.com/yourusername/sentinel/issues) with:
+If you find a bug, please [open an issue](https://github.com/srikanth-manivannan/sentinel/issues) with:
 
 - **Title:** Clear, concise description of the bug
 - **Description:** Detailed explanation of the issue
@@ -21,7 +21,7 @@ If you find a bug, please [open an issue](https://github.com/yourusername/sentin
 
 ### Suggesting Features
 
-Have an idea? [Open a discussion](https://github.com/yourusername/sentinel/discussions) to:
+Have an idea? [Open a discussion](https://github.com/srikanth-manivannan/sentinel/discussions) to:
 
 - Describe the feature or improvement
 - Explain why it would be useful
@@ -31,7 +31,7 @@ Have an idea? [Open a discussion](https://github.com/yourusername/sentinel/discu
 
 1. **Fork the repository**
    ```bash
-   git clone https://github.com/yourusername/sentinel
+   git clone https://github.com/srikanth-manivannan/sentinel
    cd sentinel
    ```
 
@@ -252,8 +252,8 @@ By contributing, you agree that your contributions will be licensed under the MI
 
 ## Questions?
 
-- Open an [issue](https://github.com/yourusername/sentinel/issues)
-- Start a [discussion](https://github.com/yourusername/sentinel/discussions)
+- Open an [issue](https://github.com/srikanth-manivannan/sentinel/issues)
+- Start a [discussion](https://github.com/srikanth-manivannan/sentinel/discussions)
 - Email: contributors@sentinel.dev
 
 ---

@@ -27,7 +27,7 @@ Open VS Code → Extensions → Search "Sentinel" → Install
 
 ### CLI Tool
 ```bash
-npm install --save-dev @sentinel/cli
+npm install --save-dev @srikanthmanivannan/sentinel-cli
 npx sentinel init
 ```
 
@@ -87,7 +87,7 @@ git commit -m "Fix login"
 # Search for "Sentinel" in VS Code Extensions
 
 # 2. Setup git hook
-npm install --save-dev @sentinel/cli
+npm install --save-dev @srikanthmanivannan/sentinel-cli
 npx sentinel init
 
 # 3. You're protected!

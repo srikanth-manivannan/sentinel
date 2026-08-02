@@ -1,5 +1,5 @@
 {
-  "name": "@sentinel/cli",
+  "name": "@srikanthmanivannan/sentinel-cli",
   "version": "0.1.0",
   "description": "CLI tool for Sentinel security scanning with git hook integration",
   "license": "MIT",
@@ -13,8 +13,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/sentinel"
+    "url": "https://github.com/srikanth-manivannan/sentinel"
   },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist"
+  ],
   "keywords": [
     "security",
     "secrets",

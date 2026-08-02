@@ -124,8 +124,8 @@ git push origin v0.1.0
 - Automatic updates for minor/patch versions
 
 ### npm Registry
-- Package: **@sentinel/cli** (v0.1.0)
-- Install: `npm install -g @sentinel/cli`
+- Package: **@srikanthmanivannan/sentinel-cli** (v0.1.0)
+- Install: `npm install -g @srikanthmanivannan/sentinel-cli`
 - Use: `sentinel init` to set up git hooks
 
 ---
@@ -266,14 +266,14 @@ Before publishing, verify:
 
 **Git Hook Setup:**
 ```bash
-npm install --save-dev @sentinel/cli
+npm install --save-dev @srikanthmanivannan/sentinel-cli
 npx sentinel init
 ```
 
 ### For Developers
 
 ```bash
-git clone https://github.com/yourusername/sentinel
+git clone https://github.com/srikanth-manivannan/sentinel
 cd sentinel
 npm install
 npm run compile
@@ -377,10 +377,10 @@ You'll need to set GitHub secrets for automated publishing:
 ## 📞 Support & Maintenance
 
 ### Bug Reports
-- GitHub Issues: https://github.com/yourusername/sentinel/issues
+- GitHub Issues: https://github.com/srikanth-manivannan/sentinel/issues
 
 ### Feature Requests
-- GitHub Discussions: https://github.com/yourusername/sentinel/discussions
+- GitHub Discussions: https://github.com/srikanth-manivannan/sentinel/discussions
 
 ### Security Issues
 - Email: security@sentinel.dev

@@ -40,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Docker** — Registry tokens
 - **PII** — SSN, credit cards, emails, phone numbers
 
-#### CLI Tool (@sentinel/cli)
+#### CLI Tool (@srikanthmanivannan/sentinel-cli)
 - Command-line secret scanning
 - Git pre-commit hook setup
 - Batch file scanning

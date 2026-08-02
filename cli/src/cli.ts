@@ -181,7 +181,7 @@ Examples:
 Environment:
   SENTINEL_FORCE           Bypass secret detection with --force flag
 
-More info: https://github.com/yourusername/sentinel
+More info: https://github.com/srikanth-manivannan/sentinel
 `);
   return 0;
 }

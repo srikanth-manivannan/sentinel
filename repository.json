@@ -101,7 +101,7 @@
   },
   "platforms": {
     "vscodeMarketplace": "https://marketplace.visualstudio.com/items?itemName=sentinel.sentinel",
-    "npm": "https://www.npmjs.com/package/@sentinel/cli"
+    "npm": "https://www.npmjs.com/package/@srikanthmanivannan/sentinel-cli"
   },
   "version": "0.1.0",
   "releaseDate": "2026-07-11",

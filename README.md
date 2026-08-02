@@ -5,7 +5,7 @@
 Keep your team secure with real-time scanning in VS Code, automatic pre-commit checks, and comprehensive audit logging.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Build Status](https://github.com/yourusername/sentinel/actions/workflows/publish.yml/badge.svg)](https://github.com/yourusername/sentinel/actions)
+[![Build Status](https://github.com/srikanth-manivannan/sentinel/actions/workflows/publish.yml/badge.svg)](https://github.com/srikanth-manivannan/sentinel/actions)
 
 ---
 
@@ -38,7 +38,7 @@ That's it! Sentinel will start scanning your workspace automatically.
 To prevent accidental commits with secrets:
 
 ```bash
-npm install --save-dev @sentinel/cli
+npm install --save-dev @srikanthmanivannan/sentinel-cli
 npx sentinel init
 ```
 
@@ -283,7 +283,7 @@ rm ~/.sentinel/audit.log
 ### Clone & Install
 
 ```bash
-git clone https://github.com/yourusername/sentinel
+git clone https://github.com/srikanth-manivannan/sentinel
 cd sentinel
 npm install
 ```
@@ -371,8 +371,8 @@ Special thanks to:
 
 ## 📞 Support
 
-- **Issues & Bugs:** [GitHub Issues](https://github.com/yourusername/sentinel/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/sentinel/discussions)
+- **Issues & Bugs:** [GitHub Issues](https://github.com/srikanth-manivannan/sentinel/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/srikanth-manivannan/sentinel/discussions)
 - **Security Issues:** Please email security@sentinel.dev (don't open public issues)
 
 ---
