@@ -94,6 +94,8 @@ sentinel init
 sentinel help
 ```
 
+`sentinel init` writes `.git/hooks/pre-commit` unconditionally — it does not detect or preserve a pre-existing hook. Once installed, only **high-severity** findings block a commit; lower-severity findings are printed as warnings. Full CLI details, including behavior diagrams, are in the [CLI README](./cli/README.md).
+
 ---
 
 ## 🔑 What Gets Detected?
@@ -146,6 +148,8 @@ Sentinel detects 70+ types of secrets across these categories:
 ---
 
 ## ⚙️ Configuration
+
+> Custom patterns, whitelist, and severity config below (`.sentinelrc.json`) are read by the **VS Code extension only**. The CLI tool does not currently load this file — see [cli/README.md](./cli/README.md) for what the CLI supports.
 
 ### Basic Configuration
 
@@ -223,7 +227,7 @@ Define patterns using JavaScript regex syntax:
 npx sentinel init
 ```
 
-This creates `.git/hooks/pre-commit` that runs on every commit.
+This creates `.git/hooks/pre-commit` that runs on every commit. It overwrites any existing `pre-commit` hook without checking for one first — if you already have a pre-commit hook, back it up before running `init`.
 
 ### Manual Setup
 
