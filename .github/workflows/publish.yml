@@ -52,16 +52,17 @@ jobs:
           npm version ${{ steps.tag_version.outputs.VERSION }} --no-git-tag-version || true
           npm run build
 
-      - name: Publish to VS Code Marketplace
-        run: |
-          npx vsce publish --pat ${{ secrets.VS_CODE_MARKETPLACE_PAT }}
-
       - name: Publish CLI to npm
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           cd cli
           npm publish
+
+      - name: Publish to VS Code Marketplace
+        continue-on-error: true
+        run: |
+          npx vsce publish --pat ${{ secrets.VS_CODE_MARKETPLACE_PAT }}
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v1
